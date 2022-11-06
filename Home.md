@@ -5,7 +5,7 @@
 # 必要な拡張機能
 
 ドキュメント類はできる限りコードで記述し、更新履歴を残す。  
-主要な図は [PlantUML](https://plantuml.com/ja/) を使って記述する。
+主要な図は [PlantUML](https://plantuml.com/ja/) を使って記述する。  
 ブラウザでするために Chrome拡張機能の [Pegmatite](https://chrome.google.com/webstore/detail/pegmatite/jegkfbnfbfnohncpcfcimepibmhlkldo) をインストールすること。
 
 # 仕様書
